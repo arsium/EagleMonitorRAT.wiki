@@ -4,7 +4,7 @@ Ideas :
 
 * Patch AMSI (client)
 * Patch ETW (client)
-* Erase PE from PEB (Client)
+* Erase/Randomize PE from PEB (Client)
 * Remote Shell (CMD & Powershell)
 
 Current State
