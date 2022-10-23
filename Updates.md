@@ -7,7 +7,7 @@ Ideas :
 * Erase PE from PEB (Client)
 * Remote Shell (CMD & Powershell)
 
-Current States
+Current State
 
 | State | Features          |
 | ----- | ----------------- |
