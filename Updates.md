@@ -2,9 +2,9 @@
 
 Ideas :
 
-* Patch AMSI (client)
-* Patch ETW (client)
-* Erase/Randomize PE from PEB (Client)
+* Patch AMSI (evasion)
+* Patch ETW (evasion)
+* Erase/Randomize PE from PEB (evasion)
 * Remote Shell (CMD & Powershell)
 
 Current State
