@@ -5,6 +5,7 @@ Ideas :
 * Patch AMSI (evasion)
 * Patch ETW (evasion)
 * Erase/Randomize PE from PEB (evasion)
+* Anti-Debug
 * Remote Shell (CMD & Powershell)
 
 Current State
