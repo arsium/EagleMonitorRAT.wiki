@@ -16,7 +16,7 @@ Current State
 | ✅     | Patch ETW         |
 | ✅     | Erase PE from PEB |
 | ✅     | AntiDBG |
-| 📘     | Remote Shell      |
+| ✅     | Remote Shell      |
 
 Legend
 
