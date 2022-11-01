@@ -14,7 +14,7 @@ Current State
 | ----- | ----------------- |
 | ✅     | Patch AMSI        |
 | ✅     | Patch ETW         |
-| ✅     | Erase PE from PEB |
+| ✅     | Erase/Randomize PE from PEB |
 | ✅     | AntiDBG |
 | ✅     | Remote Shell      |
 
