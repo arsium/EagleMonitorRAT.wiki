@@ -2,6 +2,9 @@
 
 Ideas :
 
+* Improving communication (RSA-2048/4096 + AES)
+* Improving the foundations (code refractoring, serialization...)
+
 Legend
 
 | State | Description       |
