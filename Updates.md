@@ -2,22 +2,6 @@
 
 Ideas :
 
-* Patch AMSI (evasion)
-* Patch ETW (evasion)
-* Erase/Randomize PE from PEB (evasion)
-* Anti-Debug
-* Remote Shell (CMD & Powershell)
-
-Current State
-
-| State | Features          |
-| ----- | ----------------- |
-| ✅     | Patch AMSI        |
-| ✅     | Patch ETW         |
-| ✅     | Erase/Randomize PE from PEB |
-| ✅     | AntiDBG |
-| ✅     | Remote Shell      |
-
 Legend
 
 | State | Description       |
@@ -28,3 +12,13 @@ Legend
 | 📗     | Testing           |
 | ✅     | Finished          |
 
+
+
+V3.2.3.0 : 
+| State | Features          |
+| ----- | ----------------- |
+| ✅     | Patch AMSI        |
+| ✅     | Patch ETW         |
+| ✅     | Erase/Randomize PE from PEB |
+| ✅     | AntiDBG |
+| ✅     | Remote Shell      |
