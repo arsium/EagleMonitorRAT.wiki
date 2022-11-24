@@ -2,6 +2,14 @@
 
 Ideas : 
 
+* BypassUAC
+* TCP Information
+
+| State | Features          |
+| ----- | ----------------- |
+| ✅     | BypassUAC        |
+| ✅     | TCP Information        |
+
 Legend
 
 | State | Description       |
