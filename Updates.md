@@ -4,6 +4,7 @@ Ideas :
 
 * BypassUAC
 * TCP Information
+* Many optimizations & fixes
 
 | State | Features          |
 | ----- | ----------------- |
