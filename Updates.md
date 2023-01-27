@@ -1,6 +1,6 @@
 # Updates
 
-Ideas : 
+## Ideas (new rat maybe ?) : 
 
 * Writing new network protocol
 * Using another serializer
@@ -12,7 +12,9 @@ Ideas :
 | 📘    | Using another serializer       |
 | 📘    | Writing new network protocol        |
 
-Legend
+***
+
+## Legend
 
 | State | Description       |
 | ----- | ----------------- |
