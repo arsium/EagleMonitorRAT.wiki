@@ -14,7 +14,7 @@
 
 ***
 
-## Legend
+## Legend :
 
 | State | Description       |
 | ----- | ----------------- |
