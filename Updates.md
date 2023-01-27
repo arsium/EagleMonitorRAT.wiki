@@ -2,14 +2,15 @@
 
 Ideas : 
 
-* BypassUAC
-* TCP Information
-* Many optimizations & fixes
+* Writing new network protocol
+* Using another serializer
+* Server Signature
 
 | State | Features          |
 | ----- | ----------------- |
-| ✅     | BypassUAC        |
-| ✅     | TCP Information        |
+| 📘    | Server Signature        |
+| 📘    | Using another serializer       |
+| 📘    | Writing new network protocol        |
 
 Legend
 
@@ -23,13 +24,3 @@ Legend
 
 
 ***
-
-
-V3.2.3.0 : 
-| State | Features          |
-| ----- | ----------------- |
-| ✅     | Patch AMSI        |
-| ✅     | Patch ETW         |
-| ✅     | Erase/Randomize PE from PEB |
-| ✅     | AntiDBG |
-| ✅     | Remote Shell      |
